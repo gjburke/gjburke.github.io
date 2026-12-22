@@ -17,17 +17,18 @@
 }
 
 .project-card {
-  position: relative;
-  padding-left: 1.4em;
   display: grid;
-  gap: 8px 24px;
-  margin: 20px, 0;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 8px 10px;
+}
+
+.project-card > :not(.project-marker) {
+  grid-column: 2;
+  overflow-wrap: anywhere;
 }
 
 .project-marker {
-  position: absolute;
-  left: 0;
-  top: 0;
+  grid-area: 1 / 1;
   margin-top: 1.5px;
 }
 
