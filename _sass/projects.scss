@@ -17,6 +17,7 @@
 }
 
 .project-card {
+  position: relative;
   display: grid;
   grid-template-columns: max-content minmax(0, 1fr);
   gap: 8px 10px;
@@ -39,7 +40,14 @@
     font-size: larger;
 }
 
-.project-title:hover {
+.project-title::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+}
+
+.project-card:hover .project-title {
     text-decoration: underline;
 }
 
