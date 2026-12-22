@@ -48,7 +48,7 @@ body {
     background-color: var(--bg-color);
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1, h2, h4, h5, h6 {
     line-height: normal;
     font-weight: 600;
     color: var(--heading-color);
@@ -127,10 +127,27 @@ header {
     margin: 0;
 }
 
-/* Special Headers */
+.shrink-title {
+    font-size: clamp(1.125rem, 4vw, 1.5em);
+    overflow-wrap: anywhere;
+}
 
-.subheading {
+.header-content > time,
+.header-content > span {
+    color: var(--muted-color);
+}
+
+/* Section labels in HTML and Markdown content. */
+h3 {
     color: var(--muted-color);
     letter-spacing: 0.025em;
     font-size: 100%;
+    font-weight: inherit;
+    line-height: 1.5;
+    margin: 1em 0;
+    text-transform: uppercase;
+}
+
+h3::before {
+    content: "| ";
 }

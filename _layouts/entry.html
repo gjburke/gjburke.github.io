@@ -9,8 +9,8 @@
   <body>
     <div class="content">
       <div class="header-content">
-        <h2>{{ page.title }}</h2>
-        <h3>{{ page.date | date: "%-m/%-d/%Y" }}</h3>
+        <h2 class="shrink-title">{{ page.title }}</h2>
+        <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%-m/%-d/%Y" }}</time>
       </div>
       <hr>
       <div class="main">

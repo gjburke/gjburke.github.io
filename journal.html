@@ -19,7 +19,7 @@ title: Notes
         
         {% for year in years %}
             <section>
-                <p class="subheading">| {{year.name}}</p>
+                <h3>{{ year.name }}</h3>
                 <ul class="journal-entries">
                     {% for entry in year.items %} 
                         <li><a href="{{ entry.url }}">{{ entry.title }}</a><span>{{ entry.date | date: "%-m/%-d/%Y"}}</span></li>

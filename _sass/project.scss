@@ -4,10 +4,12 @@
     padding: 5px;
     display: flex;
     align-content: space-between;
-    gap: 20px;
+    flex-wrap: wrap;
+    gap: 5px 20px;
 }
 
 .header-content > a {
+    overflow-wrap: anywhere;
     font-style: italic;
     text-decoration: none;
 }
