@@ -33,15 +33,7 @@ layout: default
                 <li><a class="topics-list-arrow">-&gt;&nbsp;&nbsp;</a><a class="topics-list-text" href={{page.link}}>{{page.blurb}}</a></li>
             {% endfor %}
         </ul>
-        <p id="resume-container">
-            <span>Oh and if you're a recruiter, here's my resume(s):</span>
-            <span id="resumes"> 
-                <a href="assets\images\Griffin_Burke_Resume.pdf" target="_blank">Main</a>
-                <!--<a href="assets\images\Griffin_Burke_SWE_Resume.pdf" target="_blank">Software</a> 
-                <a href="assets\images\Griffin_Burke_ML_Resume.pdf" target="_blank">ML/AI</a> 
-                <a href="assets\images\Griffin_Burke_Data_Resume.pdf" target="_blank">Data</a>-->
-            </span>
-        </p>
+        {% include resume.html %}
     </section>
     <hr>
     <section>
