@@ -7,6 +7,7 @@
 }
 
 .journal-entries > li {
+    position: relative;
     list-style-type: none;
     display: flex;
     justify-content: space-between;
@@ -17,7 +18,14 @@
     text-decoration: none;
 }
 
-.journal-entries > li > a:hover {
+.journal-entries > li > a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+}
+
+.journal-entries > li:hover > a {
     text-decoration: underline;
 }
 
