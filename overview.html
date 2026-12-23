@@ -1,0 +1,56 @@
+---
+title: Overview
+layout: default
+---
+<div class="home-container">
+    <section>
+        <div id="head-section">
+            <div>
+                <h2></h2>
+                <p id="nasty-fix">
+                    My name is Griffin Burke, I'm an undergrad student at the University of Illinois Urbana-Champaign studying
+                    Computer Science, with a minor in Mathematics. 
+                </p>
+                <p>
+                    As machine learning continues to evolve and become more useful,
+                    I plan on continually learning and applying it to human-centered problems.
+                </p>
+            </div>
+            <aside id="picture-container">
+                <img src="assets\images\me.jpg" alt="A picture of me"/>
+            </aside>
+        </div>
+        <p style="margin-top: -16px">Click <a href="{{ '/' | relative_url }}">here</a> for a little more personal feel</p>
+    </section>
+    <hr>
+    <section>
+        <h3>Skills</h3>
+        <p><b>Technologies:</b> Azure Databricks, LangChain, PyTorch, Scikit-learn, pandas, Flask, FastAPI, Express, React, GCP, MySQL, Git</p>
+        <p><b>Areas:</b> ML Systems, AI Engineering, Computer Vision</p>
+        <h3>Projects</h3>
+        <ul class="topics-list">
+            {% assign specific_projects = site.projects | where: "featured", true | sort: "number" | reverse %}
+            {% for project in specific_projects %}
+                <li>
+                    <a href="{{ project.url | relative_url }}">
+                        <span class="topics-list-arrow" aria-hidden="true"></span>
+                        <span class="topics-list-description">
+                        <b class="topics-list-title">{{ project.name | escape }}</b> / 
+                        {% for area in project.areas %}
+                            {{ area }}{% unless forloop.last %}, {% endunless %}
+                        {% endfor %}
+                        </span>
+                    </a>
+                </li>
+            {% endfor %}
+        </ul>
+        <h3>Currently</h3>
+        <p><b>Working on</b> a note-taking system that gives me a distributed store and centralized view of my various notes taken in various mediums</p>
+        <p><b>Exploring</b> the types of problems I want to have an impact on, and how I can grow in order to contribute to their solutions better</p>
+    </section>
+    <hr>
+    <section>
+        {% include resume.html %}
+        <p>My GitHub is <a href="https://github.com/gjburke">gjburke</a>, contact me at gjburke2[at]illinois[dot]edu</p>
+    </section>
+</div>

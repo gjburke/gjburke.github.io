@@ -20,6 +20,7 @@ layout: default
                 <img src="assets\images\me.jpg" alt="A picture of me"/>
             </aside>
         </div>
+        <p style="margin-top: -16px">You can find a quick overview of my work <a href="{{ '/overview.html' | relative_url }}">here</a></p>
     </section>
     <hr>
     <section>
@@ -28,9 +29,14 @@ layout: default
             Right now, it's mainly focused on computer science, but who knows where life will take me.
         </p>
         <h3>Quick Look</h3>
-        <ul id="topics-list">
-            {% for page in site.data.navigation %}
-                <li><a class="topics-list-arrow">-&gt;&nbsp;&nbsp;</a><a class="topics-list-text" href={{page.link}}>{{page.blurb}}</a></li>
+        <ul class="topics-list">
+            {% for item in site.data.navigation %}
+                <li>
+                    <a href="{{ item.link | relative_url }}">
+                        <span class="topics-list-arrow" aria-hidden="true"></span>
+                        <span class="topics-list-title">{{ item.blurb | escape }}</span>
+                    </a>
+                </li>
             {% endfor %}
         </ul>
         {% include resume.html %}

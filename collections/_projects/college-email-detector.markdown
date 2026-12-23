@@ -9,12 +9,12 @@ stack:
  - scikit-learn
  - Gmail API
  - NLTK
-concepts:
+areas:
  - Machine Learning
- - Data Pipeline
- - API Utilization
+ - Data Engineering
 year: 2022
 number: 0
+featured: true
 ---
 
 **Update as of 12/27/2025:** This project was originally worked on and off from May 2020 to August 2022. Then I refactored it a little bit and put it on github in the early Summer of 2024.

@@ -8,10 +8,12 @@ stack:
  - React Native
  - React Redux Toolkit
  - TypeScript
-concepts:
- - Mobile Development
+areas:
+ - Mobile
+ - Software Development
 year: 2025
 number: 2
+featured: false
 ---
 
 **Update as of 12/27/2025:** I don't have any plans on continuing this project, even though it's not complete. It was a summer 2024 project.

@@ -9,12 +9,12 @@ stack:
  - Flask
  - Keras
  - SQLite
-concepts:
- - Machine Learning
+areas:
  - Neural Networks
  - Web Development
 year: 2024
 number: 1
+featured: true
 ---
 
 **Update as of 12/27/2025:** I started this project in the second semester of my Freshman year, and finished it during the start of the Summer of 2024.

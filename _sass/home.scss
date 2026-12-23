@@ -63,22 +63,45 @@
     text-decoration: none;
 }
 
-/* List of different topics */
-#topics-list {
+/* Quick Look and featured projects */
+.topics-list {
+    --marker: "->";
+    --marker-color: var(--muted-color);
+    --indent: 0;
+    --marker-gap: 0.5em;
+    --item-gap: 0.5em;
+    --description-gap: 0.05em;
+
     list-style: none;
-    padding: 0px 0px 0px 0px;
+    padding-inline-start: var(--indent);
 }
 
-.topics-list-arrow {
-    color: var(--muted-color);
+.topics-list > li {
+    margin-bottom: var(--item-gap);
 }
 
-.topics-list-text {
+.topics-list > li > a {
+    display: grid;
+    grid-template-columns: fit-content(35%) minmax(0, 1fr);
+    gap: var(--description-gap) var(--marker-gap);
+    align-items: baseline;
+    overflow-wrap: anywhere;
     text-decoration: none;
     color: var(--text-color);
 }
 
-.topics-list-text:hover {
+.topics-list-arrow::before {
+    content: var(--marker);
+    color: var(--marker-color);
+}
+
+.topics-list-description {
+    grid-column: 2;
+    line-height: 1.5;
+}
+
+.topics-list a:hover .topics-list-title,
+.topics-list a:focus-visible .topics-list-title {
     text-decoration: underline;
 }
 

@@ -1,0 +1,13 @@
+<script>
+    if (document.referrer) {
+        const referrer = new URL(document.referrer);
+
+        if (referrer.origin === location.origin &&
+            (
+                referrer.pathname === "{{ '/overview.html' | relative_url }}" ||
+                referrer.pathname === "{{ '/overview' | relative_url }}"
+            )) {
+            document.getElementById("back-button").href = referrer.href;
+        }
+    }
+</script>
