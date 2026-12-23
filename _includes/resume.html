@@ -1,6 +1,5 @@
 <p id="resume-container">
-    <span>Oh and if you're recruiting, here's my:</span>
-    <span id="resumes"> 
+    <span>Oh and if you're recruiting, here's my:</span><span id="resumes">
         <a href="assets\images\Griffin_Burke_CV.pdf" target="_blank">CV</a>
         <a href="assets\images\Griffin_Burke_Resume.pdf" target="_blank">Resume</a>
         <!--<a href="assets\images\Griffin_Burke_SWE_Resume.pdf" target="_blank">Software</a> 
@@ -8,3 +7,23 @@
         <a href="assets\images\Griffin_Burke_Data_Resume.pdf" target="_blank">Data</a>-->
     </span>
 </p>
+<script>
+    (() => {
+        const entry = document.getElementById("resume-container");
+        const description = entry.firstElementChild;
+        const links = document.getElementById("resumes");
+
+        function updateWidths() {
+            links.style.width = "max-content";
+            const required = links.getBoundingClientRect().width;
+            const lastLine = Array.from(description.getClientRects()).at(-1);
+            if (!lastLine) return;
+
+            const remaining = entry.getBoundingClientRect().right - lastLine.right;
+            links.style.width = remaining >= required ? `${remaining}px` : "100%";
+        }
+
+        new ResizeObserver(updateWidths).observe(entry);
+        document.fonts.ready.then(updateWidths);
+    })();
+</script>

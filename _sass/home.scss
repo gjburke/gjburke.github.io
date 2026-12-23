@@ -107,13 +107,11 @@
 
 /* Resumes */
 
-#resume-container {
-    display: flex;
-    flex-direction: row;
-}
-
 #resumes {
-    display: flex;
-    flex: auto;
+    display: inline-flex;
+    width: 100%;
+    box-sizing: border-box;
+    padding-inline: 1rem;
+    gap: 1rem;
     justify-content: space-evenly;
 }
