@@ -2,13 +2,20 @@
 
 .header-content {
     padding: 5px;
-    display: flex;
-    align-content: space-between;
-    flex-wrap: wrap;
-    gap: 5px 20px;
+    align-items: last baseline;
+    gap: 20px;
+}
+
+.header-content > .shrink-title {
+    flex-shrink: 0;
+    max-width: calc(66.667% - 20px);
+    font-size: clamp(1.5em, 4vw, 1.75em);
 }
 
 .header-content > a {
+    min-width: 33.333%;
+    text-align: right;
+    text-wrap: balance;
     overflow-wrap: anywhere;
     font-style: italic;
     text-decoration: none;
@@ -18,4 +25,11 @@
 
 .main {
     padding: 5px;
+}
+
+.main img {
+    display: block;
+    max-width: 90%;
+    height: auto;
+    margin: 0 auto;
 }
