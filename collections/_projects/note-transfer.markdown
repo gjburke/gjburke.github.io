@@ -19,6 +19,8 @@ featured: true
 
 {{ page.description }}
 
+![Note transfer splash illustration](/assets/images/for-projects/note-transfer/splash.png)
+
 **Areas:** {{ page.areas | join: ", " }}
 
 **Technologies:** {{ page.stack | join: ", " }}
@@ -97,7 +99,7 @@ This was something I haven't gotten over yet. The TrOCR model is just not good e
 
 Document parsing looked like this:
 
-![Original scan and model detections](/assets/images/for-projects/note-transfer/note-transfer-detections.png)
+![Original scan and model detections](/assets/images/for-projects/note-transfer/detections.png)
 
 For the section bounding-box detection across header and section classes:
 

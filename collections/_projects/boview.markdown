@@ -19,6 +19,8 @@ featured: True
 
 BOvine VIsion for Estimating Weight. {{ page.description }}
 
+![BoViEW pipeline visualization](/assets/images/for-projects/boview/boview-inspector.gif)
+
 **Areas:** {{ page.areas | join: ", " }}
 
 **Technologies:** {{ page.stack | join: ", " }}
