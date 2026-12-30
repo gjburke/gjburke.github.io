@@ -127,8 +127,6 @@ Right now there is a shared data type that is used throughout the pipeline, but 
 
 ## Reflection
 
-### Designing for Researchers
-
 Most of my early projects were just trying to figure out if something worked. This project was different, instead focusing on the design and communication of the code, and what it does for the user and maintainers. Designing the tools and visualizations (which used the pipeline’s functions) after I designed the pipeline was eye-opening into how the package would be used in practice, and actually led to some interface changes.
 
 I needed to make sure that my package could be used by researchers who could contribute further to my work, or just wanted to understand it. That’s why I built the CLI interface, for people who have enough technical experience but may not want to fully dive into the pipeline documentation and package interface. Throughout development, during the pipeline I was thinking “how would a developer understand each of these functions and how they relate?” and for the tools I was thinking “how would a researcher want to use this, and how can I make it easy?”.
