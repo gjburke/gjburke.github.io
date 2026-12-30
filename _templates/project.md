@@ -17,13 +17,13 @@ featured: false
 
 {{ page.description }}
 
-*{{ page.areas | join: "* / *" }}*
+**Areas:** {{ page.areas | join: ", " }}
 
 **Technologies:** {{ page.stack | join: ", " }}
 
-<!-- Current status -->
-
 <!-- Development timeline and future plans -->
+
+<!-- Current status, completion, maintaining -->
 
 ---
 
